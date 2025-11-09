@@ -1,0 +1,10 @@
+Label Mapping:
+0: BENIGN
+1: Bot
+2: DoS
+3: FTP-Patator
+4: Heartbleed
+5: Infiltration
+6: PortScan
+7: SSH-Patator
+8: Unknown
